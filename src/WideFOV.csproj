@@ -5,7 +5,7 @@
     <RootNamespace>WideFOV</RootNamespace>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
-    <GameDir>$(MSBuildThisFileDirectory)..</GameDir>
+    <GameDir>$(MSBuildThisFileDirectory)../..</GameDir>
     <ManagedDir>$(GameDir)/Gorilla Tag_Data/Managed</ManagedDir>
     <BepInExCore>$(GameDir)/BepInEx/core</BepInExCore>
     <PluginsDir>$(GameDir)/BepInEx/plugins</PluginsDir>
